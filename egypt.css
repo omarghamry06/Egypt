@@ -1,0 +1,333 @@
+img{
+  float: left;
+  border-radius: 13px;
+  margin-right: 2%;
+
+}
+.head p{
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-size: 20px;
+  font-weight: 700;
+  text-shadow: 20px black;
+}
+
+
+.head{
+    background-color: gold;
+    padding:  2% 2% 2% 0;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  
+}
+.boody{
+   position: relative;
+    min-height: 100vh;
+ background-color:rgb(174, 162, 162);
+ z-index: 0;
+
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 80px;
+  padding-top: 2% ;
+  padding-left: 1%;
+ 
+}
+
+
+.card
+{
+    width:300px;
+    height: 270px;
+    transform-style: preserve-3d;
+    transition:  1.3s;
+    cursor: pointer;
+    margin-left: 2.8%;
+   
+}
+
+.card:hover
+{
+    transform: rotateY(180deg)
+}
+
+
+
+.card-front{
+    position:absolute;
+background-image: url(https://media.snl.no/media/14291/standard_CairoEgMuseumTaaMaskMostlyPhotographed_1_.jpg);
+background-size: cover;
+background-position: center;
+  backface-visibility: hidden;
+  width: 300px;
+  height: 270px;
+  border-radius: 10px;
+  
+
+
+}
+
+.card-back{
+    position:absolute;
+    background-color: rgb(201, 188, 188);
+    color: rgb(5, 5, 5);
+     transform: rotateY(180deg);
+     font-size: 13.3px;
+     align-items: center;
+    backface-visibility: hidden;
+    width: 300px;
+  height: 270px;
+  border-radius: 10px;
+ 
+  
+   
+}
+
+.card-front1{
+    position:absolute;
+background-image: url(https://th.bing.com/th/id/OIP.y8O3J6lL1y9JDEsUVt04LwHaE9?w=319&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3);
+background-size: cover;
+background-position: center;
+  backface-visibility: hidden;
+  width:300px;
+  height: 270px;
+  border-radius: 10px;
+ 
+
+}
+.card-back1{
+    position:absolute;
+    background-color: rgb(201, 188, 188);
+    color: rgb(5, 5, 5);
+     transform: rotateY(180deg);
+     font-size: 13px;
+     align-items: center;
+    backface-visibility: hidden;
+    width:300px;
+  height: 270px;
+  border-radius: 10px;
+    
+   
+} 
+
+.card-front2{
+    position:absolute;
+background-image: url(https://tse2.mm.bing.net/th/id/OIP.UqGqFMLVWODyuouN4Jx9VAAAAA?rs=1&pid=ImgDetMain&o=7&rm=3);
+background-size: cover;
+background-position: center;
+  backface-visibility: hidden;
+  width:300px;
+  height: 270px;
+  border-radius: 10px;
+  
+
+
+}
+
+.card-back2{
+    position:absolute;
+    background-color: rgb(201, 188, 188);
+    color: rgb(5, 5, 5);
+     transform: rotateY(180deg);
+     font-size: 12px;
+     align-items: center;
+    backface-visibility: hidden;
+    width:300px;
+  height: 270px;
+  border-radius: 10px;
+ 
+   
+}
+
+
+
+.card-front3{
+    position:absolute;
+background-image: url(https://th.bing.com/th/id/OIP.PuCqsyD8A9aIA4ReXJN1FQHaJr?w=149&h=195&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3);
+background-size: cover;
+background-position: center;
+  backface-visibility: hidden;
+  width:300px;
+  height: 270px;
+  border-radius: 10px;
+  
+
+
+}
+
+.card-back3{
+    position:absolute;
+    background-color: rgb(201, 188, 188);
+    color: rgb(5, 5, 5);
+     transform: rotateY(180deg);
+     font-size: 12px;
+     align-items: center;
+    backface-visibility: hidden;
+    width:300px;
+  height: 270px;
+  border-radius: 10px;
+ 
+   
+}
+.card-front4{
+    position:absolute;
+background-image: url(https://tse1.mm.bing.net/th/id/OIP.zfTu61a6P7PaqfQ5Y5FmgwHaLH?w=682&h=1024&rs=1&pid=ImgDetMain&o=7&rm=3);
+background-size: cover;
+background-position: center;
+  backface-visibility: hidden;
+  width:300px;
+  height: 270px;
+  border-radius: 10px;
+  
+
+
+}
+
+.card-back4{
+    position:absolute;
+    background-color: rgb(201, 188, 188);
+    color: rgb(5, 5, 5);
+     transform: rotateY(180deg);
+     font-size: 11px;
+     align-items: center;
+    backface-visibility: hidden;
+    width:300px;
+  height: 270px;
+  border-radius: 10px;
+ 
+   
+}
+.card-front5{
+    position:absolute;
+background-image: url(https://th.bing.com/th/id/R.4f6cb2ad88882124f377ea91fecadabc?rik=bKN0RLkxk1r8gA&pid=ImgRaw&r=0);
+background-size: cover;
+background-position: center;
+  backface-visibility: hidden;
+  width:300px;
+  height: 270px;
+  border-radius: 10px;
+  
+
+
+}
+
+.card-back5{
+    position:absolute;
+    background-color: rgb(201, 188, 188);
+    color: rgb(5, 5, 5);
+     transform: rotateY(180deg);
+     font-size: 11px;
+     align-items: center;
+    backface-visibility: hidden;
+    width:300px;
+  height: 270px;
+  border-radius: 10px;
+ 
+   
+}
+.card-front6{
+    position:absolute;
+background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Ramses_II_British_Museum.jpg/500px-Ramses_II_British_Museum.jpg);
+background-size: cover;
+background-position: center;
+  backface-visibility: hidden;
+  width:300px;
+  height: 270px;
+  border-radius: 10px;
+  
+
+
+}
+
+.card-back6{
+    position:absolute;
+    background-color: rgb(201, 188, 188);
+    color: rgb(5, 5, 5);
+     transform: rotateY(180deg);
+     font-size: 9.5px;
+     align-items: center;
+    backface-visibility: hidden;
+    width:300px;
+  height: 270px;
+  border-radius: 10px;
+ 
+   
+}
+.card-front7{
+    position:absolute;
+background-image: url(https://th.bing.com/th/id/OIP.1fPd09COhE3CaUlRdn9PcQHaHa?w=176&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3);
+background-size: cover;
+background-position: center;
+  backface-visibility: hidden;
+  width:300px;
+  height: 270px;
+  border-radius: 10px;
+  
+
+
+}
+
+.card-back7{
+    position:absolute;
+    background-color: rgb(201, 188, 188);
+    color: rgb(5, 5, 5);
+     transform: rotateY(180deg);
+     font-size: 11px;
+     align-items: center;
+    backface-visibility: hidden;
+    width:300px;
+  height: 270px;
+  border-radius: 10px;
+ 
+   
+}
+.card-front8{
+    position:absolute;
+background-image: url(https://tse4.mm.bing.net/th/id/OIP.axPaG7JZFl_Kn70Jti_tFwHaEy?rs=1&pid=ImgDetMain&o=7&rm=3);
+background-size: cover;
+background-position: center;
+  backface-visibility: hidden;
+  width:300px;
+  height: 270px;
+  border-radius: 10px;
+  
+  
+
+
+}
+
+.card-back8{
+    position:absolute;
+    background-color: rgb(201, 188, 188);
+    color: rgb(5, 5, 5);
+     transform: rotateY(180deg);
+     font-size: 11px;
+     align-items: center;
+    backface-visibility: hidden;
+    width:300px;
+  height: 270px;
+  border-radius: 10px;
+ 
+ 
+   
+}
+
+
+
+.btn button{
+  width:40%;
+  border-radius: 25px;
+  background-color: rgb(34, 34, 34);
+ margin-left: 30%;
+ color: white;
+ border: none;
+ padding: 2% 0 2% 0;
+  
+}
+
+
+
+
